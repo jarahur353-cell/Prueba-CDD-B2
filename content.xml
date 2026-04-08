@@ -1,0 +1,1047 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260408164120SISM3W</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260408164120MRCOO9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Producto Final CDD B</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775659270784</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnq5om0j-btrn0ocpa</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0j-btrn0ocpa</odePageId>
+      <odeBlockId>block-1773659892617-jav7im1av</odeBlockId>
+      <blockName>Proyecto de Computación y Robótica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0j-btrn0ocpa</odePageId>
+          <odeBlockId>block-1773659892617-jav7im1av</odeBlockId>
+          <odeIdeviceId>idevice-1773659892615-o8nl5pmvl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este recurso recoge el diseño de un proyecto educativo para la materia de Computación y Robótica en 2.º de ESO. En él se presentan las distintas actividades y situaciones de aprendizaje que se desarrollan a lo largo del curso, así como las herramientas digitales utilizadas y los instrumentos de evaluación del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773659892615-o8nl5pmvl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este recurso recoge el diseño de un proyecto educativo para la materia de Computación y Robótica en 2.º de ESO. En él se presentan las distintas actividades y situaciones de aprendizaje que se desarrollan a lo largo del curso, así como las herramientas digitales utilizadas y los instrumentos de evaluación del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0k-s2vl1brzh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Contexto de la asignatura</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Contexto de la asignatura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Contexto de la asignatura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-s2vl1brzh</odePageId>
+      <odeBlockId>block-1773659929173-4mw3iu8d0</odeBlockId>
+      <blockName>Contexto del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-s2vl1brzh</odePageId>
+          <odeBlockId>block-1773659929173-4mw3iu8d0</odeBlockId>
+          <odeIdeviceId>idevice-1773659929172-mgpvgvhre</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto está dirigido al alumnado de 2.º de ESO dentro de la materia de Computación y Robótica. A través de distintas actividades se trabajan contenidos relacionados con la programación, el pensamiento computacional y el uso responsable de la tecnología.</p>
+<p>Las actividades incluyen el desarrollo de pequeños proyectos de programación con Scratch, retos de robótica utilizando Micro:bit y la creación de contenidos web sencillos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773659929172-mgpvgvhre","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto está dirigido al alumnado de 2.º de ESO dentro de la materia de Computación y Robótica. A través de distintas actividades se trabajan contenidos relacionados con la programación, el pensamiento computacional y el uso responsable de la tecnología.</p>\n<p>Las actividades incluyen el desarrollo de pequeños proyectos de programación con Scratch, retos de robótica utilizando Micro:bit y la creación de contenidos web sencillos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0k-rpuumrcva</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Situaciones de aprendizaje</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Situaciones de aprendizaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Situaciones de aprendizaje</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-rpuumrcva</odePageId>
+      <odeBlockId>block-1773659954800-w5umngqfz</odeBlockId>
+      <blockName>Situaciones de aprendizaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-rpuumrcva</odePageId>
+          <odeBlockId>block-1773659954800-w5umngqfz</odeBlockId>
+          <odeIdeviceId>idevice-1773659954798-0o360ngyz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo del curso se plantean diferentes situaciones de aprendizaje que permiten al alumnado desarrollar competencias relacionadas con la programación y la robótica.</p>
+<p>Entre ellas destacan:</p>
+<ul>
+<li>SdA 1: Programación de un videojuego con Scratch</li>
+<li>SdA 2: Reto de robótica con Micro:bit</li>
+<li>SdA 3: Creación de una página web sencilla</li>
+</ul>
+<p>Estas actividades permiten trabajar la resolución de problemas, la creatividad y el pensamiento computacional.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773659954798-0o360ngyz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo del curso se plantean diferentes situaciones de aprendizaje que permiten al alumnado desarrollar competencias relacionadas con la programación y la robótica.</p>\n<p>Entre ellas destacan:</p>\n<ul>\n<li>SdA 1: Programación de un videojuego con Scratch</li>\n<li>SdA 2: Reto de robótica con Micro:bit</li>\n<li>SdA 3: Creación de una página web sencilla</li>\n</ul>\n<p>Estas actividades permiten trabajar la resolución de problemas, la creatividad y el pensamiento computacional.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0k-ra7rw10zx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Línea temporal del curso</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Línea temporal del curso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Línea temporal del curso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-ra7rw10zx</odePageId>
+      <odeBlockId>block-1773660009162-mitbqq618</odeBlockId>
+      <blockName>Organización temporal del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-ra7rw10zx</odePageId>
+          <odeBlockId>block-1773660009162-mitbqq618</odeBlockId>
+          <odeIdeviceId>idevice-1773660009160-fwckgmuxc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para facilitar la comprensión del desarrollo del proyecto se incluye una línea temporal donde se muestra la secuenciación de las distintas unidades didácticas y situaciones de aprendizaje a lo largo del curso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773660009160-fwckgmuxc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para facilitar la comprensión del desarrollo del proyecto se incluye una línea temporal donde se muestra la secuenciación de las distintas unidades didácticas y situaciones de aprendizaje a lo largo del curso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-ra7rw10zx</odePageId>
+      <odeBlockId>block-1773660028048-h3kx2tn27</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-ra7rw10zx</odePageId>
+          <odeBlockId>block-1773660028048-h3kx2tn27</odeBlockId>
+          <odeIdeviceId>idevice-1773660028047-hnqfczek5</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1773660028047-hnqfczek5" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-03-16 122126.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-16 122126.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773660028047-hnqfczek5","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-03-16 122126.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-03-16 122126.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0k-3w75pe3a9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Recursos y herramientas</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Recursos y herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Recursos y herramientas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-3w75pe3a9</odePageId>
+      <odeBlockId>block-1773660123702-cdmsovzjg</odeBlockId>
+      <blockName>Herramientas digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-3w75pe3a9</odePageId>
+          <odeBlockId>block-1773660123702-cdmsovzjg</odeBlockId>
+          <odeIdeviceId>idevice-1773660123701-9yzfamw6p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el desarrollo del proyecto, el alumnado dispone de diferentes recursos digitales que facilitan el aprendizaje y la realización de las actividades.</p>
+<p>Se incluye el siguiente panel de curación de contenidos con recursos relacionados con la programación y el uso de herramientas digitales:</p>
+<p>Padlet: <a href="https://padlet.com/sbelelm876/mi-sandbox-exquisito-qki1qen68lp0n8jr" id="link_1">https://padlet.com/sbelelm876/mi-sandbox-exquisito-qki1qen68lp0n8jr</a><br />Symbaloo: <a href="https://www.symbaloo.com/shared/AAAABNeDjsYAA41_l1ztOQ==" id="link_2">https://www.symbaloo.com/shared/AAAABNeDjsYAA41_l1ztOQ==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773660123701-9yzfamw6p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el desarrollo del proyecto, el alumnado dispone de diferentes recursos digitales que facilitan el aprendizaje y la realización de las actividades.</p>\n<p>Se incluye el siguiente panel de curación de contenidos con recursos relacionados con la programación y el uso de herramientas digitales:</p>\n<p>Padlet: <a href=\"https://padlet.com/sbelelm876/mi-sandbox-exquisito-qki1qen68lp0n8jr\" id=\"link_1\">https://padlet.com/sbelelm876/mi-sandbox-exquisito-qki1qen68lp0n8jr</a><br />Symbaloo: <a href=\"https://www.symbaloo.com/shared/AAAABNeDjsYAA41_l1ztOQ==\" id=\"link_2\">https://www.symbaloo.com/shared/AAAABNeDjsYAA41_l1ztOQ==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0k-92aqxg5ho</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Evaluación del proyecto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Evaluación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Evaluación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-92aqxg5ho</odePageId>
+      <odeBlockId>block-1773660149360-rzyckak02</odeBlockId>
+      <blockName>Evaluación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-92aqxg5ho</odePageId>
+          <odeBlockId>block-1773660149360-rzyckak02</odeBlockId>
+          <odeIdeviceId>idevice-1773660149358-xvntwea6h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para evaluar el proyecto desarrollado en la materia de Computación y Robótica en 2.º de ESO, en el que el alumnado debe crear diferentes productos digitales como un videojuego con Scratch o actividades relacionadas con robótica, se utilizarán distintos instrumentos de evaluación que permitan valorar tanto el proceso de aprendizaje como el resultado final del trabajo.</p>
+<p style="text-align: justify;">En primer lugar, se utilizará una rúbrica de evaluación del proyecto, que permitirá valorar aspectos como el funcionamiento del programa, la correcta utilización de los bloques de programación, la creatividad en el diseño del videojuego y la presentación final del trabajo. Esta rúbrica se aplicará principalmente al finalizar el proyecto para evaluar el producto final desarrollado por el alumnado. Además, se utilizará una lista de cotejo durante el desarrollo del proyecto para comprobar si el alumnado va incorporando los distintos elementos necesarios en su programa, como personajes, movimientos, eventos o puntuación. Este instrumento permitirá realizar un seguimiento del trabajo que el alumnado va desarrollando en las distintas sesiones.</p>
+<p style="text-align: justify;">También se incluirá una autoevaluación del alumnado, de manera que puedan reflexionar sobre su propio proceso de aprendizaje, las dificultades que han encontrado durante el desarrollo del proyecto y los aspectos que consideran que han realizado mejor o que podrían mejorar en futuras actividades.</p>
+<p style="text-align: justify;">La recogida de información se realizará a través de la observación directa en el aula, la revisión de los proyectos desarrollados por el alumnado y la presentación final de los trabajos. Asimismo, se tendrán en cuenta posibles variables que pueden influir en el desarrollo de la actividad, como el ritmo de aprendizaje del alumnado, posibles dificultades técnicas o el apoyo entre compañeros durante el trabajo. De esta forma, la evaluación del proyecto no se centrará únicamente en el resultado final, sino también en el proceso seguido por el alumnado durante el desarrollo de las distintas tareas.</p>
+<p style="text-align: justify;"> </p>
+<p style="text-align: justify;">El proyecto que se presenta a continuación se basa en una Situación de Aprendizaje real desarrollada durante el primer trimestre en la materia de Computación y Robótica con el grupo de 2.º ESO B del IES Puerta del Mar. Esta actividad forma parte de la programación didáctica del departamento y está recogida en Séneca dentro de la planificación anual de la materia.</p>
+<p style="text-align: justify;">Como instrumentos de evaluación se utilizará una rúbrica para valorar el producto final del proyecto y una lista de cotejo para realizar el seguimiento del trabajo del alumnado durante el desarrollo de las distintas sesiones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773660149358-xvntwea6h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para evaluar el proyecto desarrollado en la materia de Computación y Robótica en 2.º de ESO, en el que el alumnado debe crear diferentes productos digitales como un videojuego con Scratch o actividades relacionadas con robótica, se utilizarán distintos instrumentos de evaluación que permitan valorar tanto el proceso de aprendizaje como el resultado final del trabajo.</p>\n<p style=\"text-align: justify;\">En primer lugar, se utilizará una rúbrica de evaluación del proyecto, que permitirá valorar aspectos como el funcionamiento del programa, la correcta utilización de los bloques de programación, la creatividad en el diseño del videojuego y la presentación final del trabajo. Esta rúbrica se aplicará principalmente al finalizar el proyecto para evaluar el producto final desarrollado por el alumnado. Además, se utilizará una lista de cotejo durante el desarrollo del proyecto para comprobar si el alumnado va incorporando los distintos elementos necesarios en su programa, como personajes, movimientos, eventos o puntuación. Este instrumento permitirá realizar un seguimiento del trabajo que el alumnado va desarrollando en las distintas sesiones.</p>\n<p style=\"text-align: justify;\">También se incluirá una autoevaluación del alumnado, de manera que puedan reflexionar sobre su propio proceso de aprendizaje, las dificultades que han encontrado durante el desarrollo del proyecto y los aspectos que consideran que han realizado mejor o que podrían mejorar en futuras actividades.</p>\n<p style=\"text-align: justify;\">La recogida de información se realizará a través de la observación directa en el aula, la revisión de los proyectos desarrollados por el alumnado y la presentación final de los trabajos. Asimismo, se tendrán en cuenta posibles variables que pueden influir en el desarrollo de la actividad, como el ritmo de aprendizaje del alumnado, posibles dificultades técnicas o el apoyo entre compañeros durante el trabajo. De esta forma, la evaluación del proyecto no se centrará únicamente en el resultado final, sino también en el proceso seguido por el alumnado durante el desarrollo de las distintas tareas.</p>\n<p style=\"text-align: justify;\"> </p>\n<p style=\"text-align: justify;\">El proyecto que se presenta a continuación se basa en una Situación de Aprendizaje real desarrollada durante el primer trimestre en la materia de Computación y Robótica con el grupo de 2.º ESO B del IES Puerta del Mar. Esta actividad forma parte de la programación didáctica del departamento y está recogida en Séneca dentro de la planificación anual de la materia.</p>\n<p style=\"text-align: justify;\">Como instrumentos de evaluación se utilizará una rúbrica para valorar el producto final del proyecto y una lista de cotejo para realizar el seguimiento del trabajo del alumnado durante el desarrollo de las distintas sesiones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5om0k-92aqxg5ho</odePageId>
+      <odeBlockId>block-1773739990886-kj9qgoul0</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0k-92aqxg5ho</odePageId>
+          <odeBlockId>block-1773739990886-kj9qgoul0</odeBlockId>
+          <odeIdeviceId>idevice-1773739990883-md42v2y00</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1773739990883-md42v2y00" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103155.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103155.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1773739990883-md42v2y00" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103209.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103209.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773739990883-md42v2y00","img_1":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103155.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103155.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103209.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 103209.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0l-y2y8098tu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0l-y2y8098tu</odePageId>
+      <odeBlockId>block-1773660186804-97b90aitw</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0l-y2y8098tu</odePageId>
+          <odeBlockId>block-1773660186804-97b90aitw</odeBlockId>
+          <odeIdeviceId>idevice-1773660186803-v0w2w9umb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sección se recoge la relación entre las tareas del proyecto y los criterios de evaluación de la materia. Este documento permite comprobar cómo cada actividad contribuye al desarrollo de las competencias del alumnado.<br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773660186803-v0w2w9umb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sección se recoge la relación entre las tareas del proyecto y los criterios de evaluación de la materia. Este documento permite comprobar cómo cada actividad contribuye al desarrollo de las competencias del alumnado.<br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5om0l-y2y8098tu</odePageId>
+      <odeBlockId>block-1773741562069-5ic5ztaqw</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0l-y2y8098tu</odePageId>
+          <odeBlockId>block-1773741562069-5ic5ztaqw</odeBlockId>
+          <odeIdeviceId>idevice-1773741562067-yuo06wn84</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1773741562067-yuo06wn84" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105854.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105854.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1773741562067-yuo06wn84" title="" href="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105904.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105904.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773741562067-yuo06wn84","img_1":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105854.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105854.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105904.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-03-17 105904.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5om0l-7kvhzg8de</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Créditos y licencia</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos y licencia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos y licencia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5om0l-7kvhzg8de</odePageId>
+      <odeBlockId>block-1773660208025-zs45l9usz</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5om0l-7kvhzg8de</odePageId>
+          <odeBlockId>block-1773660208025-zs45l9usz</odeBlockId>
+          <odeIdeviceId>idevice-1773660208024-e0a1b27j4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p data-start="4237" data-end="4317">Autor: Siraj Belkat El Mail<br data-start="4264" data-end="4267" />Materia: Computación y Robótica<br data-start="4298" data-end="4301" />Curso: 2.º ESO</p>
+<p data-start="4319" data-end="4343">Licencia: Uso educativo.</p>
+<p data-start="4345" data-end="4440">Este recurso ha sido elaborado como producto final del curso de Competencia Digital Docente B2.</p>
+<p data-start="4345" data-end="4440"><a href="https://drive.google.com/file/d/1uOY9VYe8l-b6Hmv78fMJWBIUqjAKtfKO/view?usp=sharing" id="link_0" title="">Descargar archivo editable (.elp)</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773660208024-e0a1b27j4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p data-start=\"4237\" data-end=\"4317\">Autor: Siraj Belkat El Mail<br data-start=\"4264\" data-end=\"4267\" />Materia: Computación y Robótica<br data-start=\"4298\" data-end=\"4301\" />Curso: 2.º ESO</p>\n<p data-start=\"4319\" data-end=\"4343\">Licencia: Uso educativo.</p>\n<p data-start=\"4345\" data-end=\"4440\">Este recurso ha sido elaborado como producto final del curso de Competencia Digital Docente B2.</p>\n<p data-start=\"4345\" data-end=\"4440\"><a href=\"https://drive.google.com/file/d/1uOY9VYe8l-b6Hmv78fMJWBIUqjAKtfKO/view?usp=sharing\" id=\"link_0\" title=\"\">Descargar archivo editable (.elp)</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
